@@ -1,0 +1,14 @@
+stage,device,batch,pinned,threads,h2d_ms,kernel_ms,d2h_ms,host_ms,total_ms,batch_ms,check,hw
+pre,cpu,1,0,1,0,0,0,2.6341,2.6341,2.6341,reference,Tesla T4
+post,cpu,1,0,1,0,0,0,0.4203,0.4203,0.4203,reference,Tesla T4
+pre,cpu,1,0,2,0,0,0,3.4701,3.4701,3.4701,reference,Tesla T4
+post,cpu,1,0,2,0,0,0,1.6192,1.6192,1.6192,reference,Tesla T4
+pre,gpu,1,0,0,0.37235,0.02099,0.37991,0,0.77325,0.77325,bit-identical,Tesla T4
+pre,gpu,8,0,0,0.29576,0.01137,0.31194,0,0.61907,4.76209,bit-identical,Tesla T4
+pre,gpu,1,1,0,0.14096,0.02107,0.10847,0,0.27049,0.27049,bit-identical,Tesla T4
+pre,gpu,2,1,0,0.12359,0.01511,0.10227,0,0.24097,0.48195,bit-identical,Tesla T4
+pre,gpu,4,1,0,0.11516,0.01179,0.09719,0,0.22415,0.89658,bit-identical,Tesla T4
+pre,gpu,8,1,0,0.11197,0.01263,0.09584,0,0.22045,1.69576,bit-identical,Tesla T4
+pre,gpu,16,1,0,0.10978,0.01149,0.09464,0,0.21592,3.08456,bit-identical,Tesla T4
+pre,gpu,32,1,0,0.10904,0.01150,0.09429,0,0.21484,5.37095,bit-identical,Tesla T4
+post,gpu,1,1,0,0.07261,0.13068,0.04242,0.00068,0.24640,0.24640,100/100 identical,Tesla T4

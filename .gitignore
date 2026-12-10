@@ -1,0 +1,43 @@
+# ---- Build outputs (rebuild with make / mingw32-make) ----
+pdc
+pdc.exe
+pdc_mpi
+v3_bench
+build/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# ---- Large or regenerable data ----
+v3_data.bin
+annotated.avi
+infer_models/
+yolov8n_b*.onnx
+yolov8n.pt
+*.zip
+
+# Uncomment to keep the sample video and the model out of git
+# (both are small enough for GitHub: 8 MB and 13 MB)
+# vtest.avi
+# yolov8n.onnx
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- Editors and OS ----
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Office lock files ----
+~$*
